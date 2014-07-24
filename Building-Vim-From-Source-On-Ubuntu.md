@@ -10,7 +10,7 @@ Compiling Vim from source is actually not that difficult. Here's what you should
 
         $ sudo apt-get remove vim vim-runtime gvim
 
-  On Ubuntu 12.04.2 you probably have to remove these packages as well:
+   On Ubuntu 12.04.2 you probably have to remove these packages as well:
 
         $ sudo apt-get remove vim-tiny vim-common vim-gui-common
 
@@ -31,12 +31,12 @@ Compiling Vim from source is actually not that difficult. Here's what you should
         $ sudo make install
 
 
-  If you want to be able to easily uninstall the package use `checkinstall` instead of `sudo make install`
+   If you want to be able to easily uninstall the package use `checkinstall` instead of `sudo make install`
 
         $ sudo apt-get install checkinstall
         $ cd vim
         $ sudo checkinstall
-  Set vim as your default editor with `update-alternatives`.
+   Set vim as your default editor with `update-alternatives`.
 
         $ sudo update-alternatives --install /usr/bin/editor editor /usr/bin/vim 1
         $ sudo update-alternatives --set editor /usr/bin/vim
