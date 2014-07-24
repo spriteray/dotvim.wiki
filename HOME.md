@@ -1,3 +1,3 @@
 [[Building GIT From Source]]
 
-[[Building Vim From Source On Ubuntu]]
+[[Building VIM From Source On Ubuntu]]
