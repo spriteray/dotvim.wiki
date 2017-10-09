@@ -2,4 +2,4 @@
 
 [[Building VIM From Source On Ubuntu]]
 
-[[Building VIM From Source On Ubuntu]]
+[[Installing DOTVIM]]
