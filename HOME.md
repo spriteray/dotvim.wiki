@@ -5,3 +5,5 @@
 [[Installing DOTVIM]]
 
 [[Solarized SecureCRT settings]]
+
+
