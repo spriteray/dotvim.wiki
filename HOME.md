@@ -3,3 +3,5 @@
 [[Building VIM From Source On Ubuntu]]
 
 [[Installing DOTVIM]]
+
+[[Solarized SecureCRT settings]]
