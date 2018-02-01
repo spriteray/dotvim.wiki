@@ -1,6 +1,3 @@
-Solarized - SecureCRT settings
-==========================
-
 ### [See official homepage for full content](http://ethanschoonover.com/solarized)
 
 Configuration (SecureCRT)
