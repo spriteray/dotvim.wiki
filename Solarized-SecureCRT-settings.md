@@ -1,8 +1,3 @@
-Solarized - SecureCRT settings
-==========================
-
-### [See official homepage for full content](http://ethanschoonover.com/solarized)
-
 Configuration (SecureCRT)
 --------------------
 
@@ -35,3 +30,5 @@ Troubleshooting Information
 [View the Solarized SecureCRT Repository] (https://github.com/DrBob5188/Solarized)
 
 [View the main Solarized repository on github] (https://github.com/altercation/ethanschoonover.com/tree/master/projects/solarized)
+
+### [See official homepage for full content](http://ethanschoonover.com/solarized)
