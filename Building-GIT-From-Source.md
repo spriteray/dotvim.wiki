@@ -18,3 +18,10 @@
         $ cd git-2.0.3
         $ make prefix=/usr/local all
         $ sudo make prefix=/usr/local install
+
+最后，安装git-completion
+
+        $ cd /usr/local/Cellar/bash-completion/[tab][tab]/etc/bash_completion.d
+        $ wget https://raw.github.com/git/git/master/contrib/completion/git-completion.bash
+        $ brew unlink bash[tab][tab]
+        $ brew link bash[tab][tab]
