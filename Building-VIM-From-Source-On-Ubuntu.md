@@ -20,8 +20,8 @@ Compiling Vim from source is actually not that difficult. Here's what you should
         $ hg clone https://code.google.com/p/vim/
         $ cd vim
         $ ./configure --with-features=huge \
-               			--enable-multibyte \
-               			--enable-rubyinterp \
+               		--enable-multibyte \
+               		--enable-rubyinterp \
 				--enable-luainterp \
 				--with-lua-prefix=/usr/include \
 				--enable-perlinterp \
