@@ -20,13 +20,17 @@ Compiling Vim from source is actually not that difficult. Here's what you should
         $ hg clone https://code.google.com/p/vim/
         $ cd vim
         $ ./configure --with-features=huge \
-                      --enable-multibyte \
-                      --enable-rubyinterp \
-                      --enable-pythoninterp \
-                      --with-python-config-dir=/usr/lib/python2.7/config \
-                      --enable-perlinterp \
-                      --enable-luainterp \
-                      --enable-gui=gtk2 --enable-cscope --prefix=/usr
+               	--enable-multibyte \
+               	--enable-rubyinterp \
+		--enable-luainterp \
+		--with-lua-prefix=/usr/include \
+		--enable-perlinterp \
+		--enable-pythoninterp \
+		--with-python-config-dir=/usr/lib/python2.7/config-x86_64-linux-gnu/ \
+		--enable-python3interp \ 
+		--with-python3-config-dir=/usr/lib/python3.4/config-3.4m-x86_64-linux-gnu/ \
+		--enable-gui=gtk2 --enable-cscope --prefix=/usr
+
         $ make VIMRUNTIMEDIR=/usr/share/vim/vim74
         $ sudo make install
 
