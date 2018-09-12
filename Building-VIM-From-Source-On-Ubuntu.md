@@ -23,7 +23,6 @@ Compiling Vim from source is actually not that difficult. Here's what you should
 			--enable-multibyte \
 			--enable-rubyinterp \
 			--enable-luainterp \
-			--with-lua-prefix=/usr/include \
 			--enable-perlinterp \
 			--enable-pythoninterp \
 			--with-python-config-dir=/usr/lib/python2.7/config-x86_64-linux-gnu/ \
